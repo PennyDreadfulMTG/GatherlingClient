@@ -7,7 +7,7 @@ pull_request_rules:
         method: merge
   - name: automatic merge dependency updates
     conditions:
-      - status-success=build
+      - check-success=build
       - author~=(pyup-bot|dependabot)
       - -files~=^(!?.github/workflows/)
     actions:
